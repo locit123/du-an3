@@ -77,9 +77,22 @@ a {
 /* heading */
 .heading {
     font-weight: 600;
+    color: rgba(13, 17, 17, 1);
+}
+
+.heading.lv1 {
     font-size: 6.2rem;
     line-height: 1.1;
-    color: rgba(13, 17, 17, 1);
+}
+
+.heading.lv2 {
+    font-size: 4.2rem;
+    line-height: 1.33;
+}
+
+.heading.lv3 {
+    font-size: 2rem;
+    line-height: 1;
 }
 
 /* ===============Header================ */
@@ -136,9 +149,9 @@ a {
     font-size: 1.6rem;
 }
 
-/* ===============Header================ */
+/* ===============Hero================ */
 .hero {
-    padding-top: 38px;
+    padding: 38px 0 70px;
 }
 
 .hero .hero-body {
@@ -282,4 +295,57 @@ a {
 
 .hero .media-block .avatar:first-child {
     margin-left: 0;
+}
+/* ===============Features================ */
+.features {
+    margin-top: 60px;
+    padding: 50px 0;
+}
+
+.features .features-content {
+    width: 1024px;
+}
+
+.features .features-top {
+    width: 58%;
+}
+
+.features .features-top .heading.lv2 {
+    margin: 18px 0;
+}
+
+.features .features-list {
+    margin-top: 60px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.features .features-list .features-item {
+    width: 22%;
+}
+
+.features .features-item .icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 102px;
+    height: 106px;
+    background-color: rgba(255, 193, 71, 1);
+    border-radius: 18px;
+}
+
+.features .features-item .icon.bg-pink {
+    background-color: rgba(255, 148, 122, 1);
+}
+.features .features-item .icon.bg-purple {
+    background-color: rgba(191, 131, 255, 1);
+}
+
+.features .features-list .heading.lv3 {
+    margin-top: 27px;
+}
+
+.features .features-list .desc.lv2 {
+    line-height: 1.68;
+    margin-top: 25px;
 }
