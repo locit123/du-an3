@@ -31,6 +31,10 @@ body {
     border: 1px solid var(--primary-color);
 }
 
+.btn:hover {
+    opacity: 0.9;
+}
+
 .btn.no-bg {
     background-color: transparent;
     color: var(--primary-color);
@@ -55,10 +59,27 @@ a {
     font-size: 1.8rem;
     line-height: 1.78;
 }
+.desc.lv1 {
+    font-size: 1.4rem;
+    line-height: 1;
+    color: rgba(118, 126, 126, 1);
+}
 
 .desc.lv2 {
     font-size: 1.6rem;
     line-height: 1;
+}
+
+.desc.lv3 {
+    font-size: 1.8rem;
+    line-height: 1.78;
+}
+/* heading */
+.heading {
+    font-weight: 600;
+    font-size: 6.2rem;
+    line-height: 1.1;
+    color: rgba(13, 17, 17, 1);
 }
 
 /* ===============Header================ */
@@ -71,6 +92,7 @@ a {
     position: sticky;
     left: 0;
     top: -32px;
+    z-index: 999;
 }
 
 .header .header-body {
@@ -112,4 +134,150 @@ a {
     min-width: 108px;
     line-height: calc(48px - 1.6px);
     font-size: 1.6rem;
+}
+
+/* ===============Header================ */
+.hero {
+    padding-top: 38px;
+}
+
+.hero .hero-body {
+    display: flex;
+    align-items: center;
+}
+.hero .hero-body .content {
+    width: 46%;
+}
+
+.hero .content .heading {
+    margin-top: 32px;
+    width: 458px;
+}
+
+.hero .content .desc.lv3 {
+    margin-top: 60px;
+    width: 374px;
+}
+
+.hero .content .text-nowrap {
+    white-space: nowrap;
+}
+
+.hero .content .actions {
+    margin-top: 56px;
+    display: flex;
+    align-items: center;
+    gap: 38px;
+}
+
+.hero .actions .btn-pause {
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 68px;
+    height: 68px;
+    background-color: rgba(255, 255, 255, 1);
+    border-radius: 50%;
+    box-shadow: 0 22px 50px rgba(0, 0, 0, 0.05);
+    border: none;
+}
+
+.hero .hero-body .media-block {
+    position: relative;
+    width: 54%;
+}
+
+.hero .media-block .image {
+    margin-left: auto;
+    background-color: rgba(222, 246, 245, 1);
+    display: block;
+    width: 90%;
+    height: 631px;
+    object-fit: cover;
+}
+.hero .media-block .position-common {
+    border-radius: 18px;
+    background-color: rgba(254, 254, 253, 1);
+    box-shadow: 0 10px 80px rgba(0, 0, 0, 0.05);
+    padding: 15px;
+}
+
+.hero .media-block .courses {
+    position: absolute;
+    left: 0;
+    top: 147px;
+    display: flex;
+    align-items: center;
+    width: 157px;
+    gap: 17px;
+}
+
+.hero .media-block .group-img {
+    position: relative;
+}
+
+.hero .media-block .group-img .ic-line {
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 999;
+}
+
+.hero .media-block .title {
+    width: 55px;
+    color: rgba(13, 17, 17, 1);
+    font-weight: 500;
+    font-size: 1rem;
+    line-height: 1;
+}
+
+.hero .media-block .schedules {
+    position: absolute;
+    bottom: 46px;
+    left: 0;
+    text-align: center;
+    width: 124px;
+    border-radius: 18px;
+    background-color: rgba(254, 254, 253, 1);
+    box-shadow: 0 10px 80px rgba(0, 0, 0, 0.05);
+}
+
+.hero .media-block .schedules .line {
+    margin-top: 20px;
+}
+
+.hero .media-block .schedules .line ~ .line {
+    margin-top: 10px;
+}
+
+.hero .media-block .students {
+    position: absolute;
+    right: 46px;
+    bottom: 46px;
+}
+
+.hero .media-block .avatar-group {
+    margin-top: 10px;
+    display: flex;
+}
+
+.hero .media-block .avatar {
+    background-color: var(--primary-color);
+    font-size: 1rem;
+    font-weight: 500;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 33px;
+    margin-left: -6px;
+    border-radius: 50%;
+    height: 33px;
+    object-fit: cover;
+}
+
+.hero .media-block .avatar:first-child {
+    margin-left: 0;
 }
