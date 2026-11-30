@@ -197,13 +197,13 @@ a {
     object-fit: cover;
 }
 .hero .media-block .position-common {
-    border-radius: 18px;
     background-color: rgba(254, 254, 253, 1);
     box-shadow: 0 10px 80px rgba(0, 0, 0, 0.05);
     padding: 15px;
 }
 
 .hero .media-block .courses {
+    border-radius: 18px;
     position: absolute;
     left: 0;
     top: 147px;
@@ -239,7 +239,7 @@ a {
     left: 0;
     text-align: center;
     width: 124px;
-    border-radius: 18px;
+    border-radius: 24px;
     background-color: rgba(254, 254, 253, 1);
     box-shadow: 0 10px 80px rgba(0, 0, 0, 0.05);
 }
@@ -256,6 +256,8 @@ a {
     position: absolute;
     right: 46px;
     bottom: 46px;
+    padding: 16px 34px;
+    border-radius: 24px;
 }
 
 .hero .media-block .avatar-group {
