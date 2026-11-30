@@ -17,6 +17,23 @@ body {
 }
 
 /* ===============Common================ */
+.line-clamp {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    -webkit-line-clamp: var(--line-clamp, 3);
+}
+.line-clamp.line-1 {
+    --line-clamp: 1;
+}
+.line-clamp.line-2 {
+    --line-clamp: 2;
+}
+
+.word-break-all {
+    word-break: break-all;
+}
+
 .btn {
     font-weight: 600;
     font-size: 1.8rem;
@@ -56,12 +73,10 @@ a {
 .desc {
     font-weight: 400;
     color: rgba(157, 166, 165, 1);
-    font-size: 1.8rem;
-    line-height: 1.78;
 }
 .desc.lv1 {
     font-size: 1.4rem;
-    line-height: 1;
+    line-height: 1.4;
     color: rgba(118, 126, 126, 1);
 }
 
@@ -73,6 +88,12 @@ a {
 .desc.lv3 {
     font-size: 1.8rem;
     line-height: 1.78;
+}
+
+.desc.lv4 {
+    font-weight: 700;
+    font-size: 1.2rem;
+    line-height: 1;
 }
 /* heading */
 .heading {
@@ -92,6 +113,11 @@ a {
 
 .heading.lv3 {
     font-size: 2rem;
+    line-height: 1;
+}
+
+.heading.lv4 {
+    font-size: 2.2rem;
     line-height: 1;
 }
 
@@ -348,4 +374,102 @@ a {
 .features .features-list .desc.lv2 {
     line-height: 1.68;
     margin-top: 25px;
+}
+/* ===============Popular================ */
+.popular {
+    padding: 55px 0;
+}
+
+.popular .heading.lv2 {
+    margin-top: 20px;
+}
+
+.popular .text-group {
+    margin-top: 23px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.popular .text-group .desc.lv3 {
+    width: 45%;
+}
+
+.popular .text-group .view-more {
+    color: var(--primary-color);
+    text-decoration: underline;
+    font-weight: 700;
+    line-height: 1;
+    font-size: 1.4rem;
+}
+
+.popular .popular-list {
+    margin-top: 60px;
+    display: flex;
+    gap: 38px;
+}
+
+.popular .popular-list .popular-item {
+    width: calc(100% / 3);
+    display: flex;
+    flex-direction: column;
+}
+
+.popular .popular-list .thumb {
+    width: 100%;
+    height: 393px;
+    object-fit: cover;
+    border-radius: 8px;
+    display: block;
+}
+
+.popular .popular-list .info {
+    position: relative;
+    margin: -60px auto 0;
+    padding: 21px;
+    width: 325px;
+    background-color: #ffffff;
+    box-shadow: 0 16px 90px rgba(0, 0, 0, 0.05);
+    border-radius: 8px;
+
+    flex: 1;
+}
+
+.popular .popular-list .price {
+    margin-top: 16px;
+    font-weight: 600;
+    font-size: 1.6rem;
+    line-height: 1;
+    color: rgba(44, 43, 77, 1);
+}
+
+.popular .popular-list .price .price-text {
+    font-weight: 400;
+}
+
+.popular .popular-list .desc.lv1 {
+    margin-top: 15px;
+}
+
+.popular .popular-list .data {
+    display: flex;
+}
+
+.popular .popular-list .data .dot {
+    display: flex;
+    align-items: center;
+}
+
+.popular .popular-list .data .dot:first-child {
+    margin-left: -8px;
+}
+
+.popular .popular-list .data .dot::before {
+    content: "";
+    display: inline-block;
+    width: 6px;
+    height: 6px;
+    background-color: var(--primary-color);
+    border-radius: 50%;
+    margin: 0 8px;
 }
