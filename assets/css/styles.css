@@ -638,3 +638,55 @@ a {
 .ready .ready-left .desc.lv3 {
     margin-top: 22px;
 }
+/* ===============Footer================ */
+.footer {
+    padding: 100px 0 45px;
+}
+
+.footer .footer-list {
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer .footer-list .title {
+    color: rgba(46, 46, 46, 1);
+    font-weight: 500;
+    font-size: 1.8rem;
+    line-height: 1.5;
+    margin-bottom: 27px;
+}
+
+.footer .footer-item {
+    width: 14%;
+}
+
+.footer .footer-item ul li {
+    margin-top: 20px;
+}
+
+.footer .footer-item ul a {
+    color: rgba(83, 83, 83, 1);
+    font-weight: 400;
+    font-size: 1.6rem;
+    line-height: 1.5;
+    display: flex;
+}
+
+.footer .footer-item .icon {
+    margin-right: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 1);
+    width: 20px;
+    height: 20px;
+}
+
+.footer .copy-right {
+    margin-top: 80px;
+    font-weight: 400;
+    font-size: 1.8rem;
+    color: rgba(176, 181, 180, 1);
+    text-align: center;
+}
