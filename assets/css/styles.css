@@ -615,3 +615,26 @@ a {
     width: 110px;
     height: 110px;
 }
+
+/* ===============Ready================ */
+.ready {
+    margin-top: 28px;
+    padding: 89px;
+    background-color: rgba(222, 246, 245, 1);
+}
+
+.ready .ready-body {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 1016px;
+}
+
+.ready .ready-left {
+    background-color: orange;
+    width: 41%;
+}
+
+.ready .ready-left .desc.lv3 {
+    margin-top: 22px;
+}
