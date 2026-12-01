@@ -631,8 +631,8 @@ a {
 }
 
 .ready .ready-left {
-    background-color: orange;
-    width: 41%;
+    width: 80%;
+    padding-right: 10px;
 }
 
 .ready .ready-left .desc.lv3 {
