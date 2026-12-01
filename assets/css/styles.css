@@ -503,3 +503,115 @@ a {
     font-size: 1.8rem;
     color: rgba(118, 126, 126, 1);
 }
+/* ===============Feedback================ */
+.feedback {
+    margin-top: 68px;
+    padding: 100px 0;
+}
+
+.feedback .feedback-body {
+    display: flex;
+    align-items: center;
+}
+
+.feedback .feedback-content {
+    width: 42%;
+}
+
+.feedback .feedback-content .quote {
+    width: 419px;
+    margin-top: 27px;
+    font-weight: 400;
+    font-size: 3.2rem;
+    line-height: 1.5;
+    color: rgba(93, 101, 100, 1);
+}
+
+.feedback .feedback-content .text-group {
+    margin-top: 45px;
+    font-weight: 500;
+    font-size: 1.6rem;
+    color: rgba(157, 166, 165, 1);
+}
+
+.feedback .feedback-content .text-group .text {
+    color: rgba(0, 0, 0, 1);
+}
+
+.feedback .feedback-content .btn-group {
+    margin-top: 45px;
+    display: flex;
+    gap: 28px;
+}
+
+.feedback .feedback-content .btn-arrow {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: none;
+    width: 50px;
+    height: 50px;
+    background-color: var(--primary-color);
+    border-radius: 50%;
+}
+
+.feedback .feedback-content .btn-arrow:last-child {
+    rotate: 180deg;
+}
+
+.feedback .media-face {
+    position: relative;
+    width: 58%;
+    height: 481px;
+    display: flex;
+    align-items: center;
+}
+
+.feedback .media-face .avatar {
+    width: 235px;
+    height: 235px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.feedback .media-face .avatar.large {
+    position: absolute;
+    top: 109px;
+    right: 171px;
+}
+
+.feedback .media-face .avatar.small {
+    position: absolute;
+    width: 78px;
+    height: 78px;
+}
+
+.feedback .media-face .avatar.small.position-1 {
+    right: 30px;
+    bottom: 30px;
+}
+.feedback .media-face .avatar.small.position-2 {
+    left: 292px;
+    bottom: 0;
+}
+
+.feedback .media-face .avatar.small.position-3 {
+    bottom: 144px;
+    left: 0;
+}
+
+.feedback .media-face .avatar.medium {
+    position: absolute;
+    left: 146px;
+    top: 0;
+    width: 92px;
+    height: 92px;
+}
+
+.feedback .media-face .avatar.big {
+    position: absolute;
+    top: 20px;
+    right: 0;
+    width: 110px;
+    height: 110px;
+}
